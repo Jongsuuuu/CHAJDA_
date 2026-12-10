@@ -1,4 +1,4 @@
-# 찾다 (CHAJDA)
+# <mark>CHAJDA</mark>
 
 📌
 
@@ -1323,7 +1323,7 @@ CHAJDA/
 
 | 구분 | 사용 기술 |
 |---|---|
-| 실행 환경 | Google Colab(Tesla T4), Google Drive, Python 3.13 |
+| 실행 환경 | Google Colab, Google Drive, Python 3.13 |
 | LLM | OpenAI gpt-4.1-mini(답변, 질의 재작성, LLM 라우터 비교), gpt-4.1(채점, 표현 변형 질문 생성) |
 | 임베딩 | OpenAI text-embedding-3-small(최종), 비교 후보 text-embedding-3-large·BAAI/bge-m3(sentence-transformers), FAISS(IndexFlatIP) |
 | 리랭커 | BAAI/bge-reranker-v2-m3(sentence-transformers CrossEncoder) |
