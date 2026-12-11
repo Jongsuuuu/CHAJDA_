@@ -1,4 +1,5 @@
 # <mark>찾다</mark> (CHAJDA)
+
 📌
 
 **사내 비정형 문서에서 질문 유형에 맞게 검색해 현재 유효한 문서에서 근거를 찾고, 원문 인용까지 확인해 답하는 한국어 RAG 시스템**
@@ -1183,18 +1184,19 @@ CHAJDA/
 
 ## 14. 기술 스택
 
-| 구분 | 사용 기술 |
+| 구분 | 기술 |
 |---|---|
-| 실행 환경 | Google Colab (Tesla T4), Google Drive |
-| LLM | OpenAI gpt-4.1-mini (답변, 라우터 비교 실험, 질의 재작성), gpt-4.1 (채점, 바꿔 쓴 질문 생성) |
-| 임베딩 | OpenAI text-embedding-3-small (자동 최적화 후보: text-embedding-3-large, BAAI/bge-m3), FAISS (IndexFlatIP) |
-| 리랭커 | BAAI/bge-reranker-v2-m3 (sentence-transformers CrossEncoder, fp16) |
-| 한국어 처리 | Kiwi (kiwipiepy), rapidfuzz |
-| 검색 | rank_bm25, 가중 RRF, regex (정규식 시간 제한) |
-| 문서 파싱 | PyMuPDF (본문·표), python-docx, python-pptx, openpyxl, pandas |
-| OCR | EasyOCR (한국어, 영어), OpenCV (테두리 상자 검출) |
-| 캐시·저장 | SQLite, Parquet (pyarrow), NumPy |
-| 결과 정리 | matplotlib, tabulate |
-| 인터페이스 | Streamlit, Cloudflare Tunnel |
-| 테스트 | pytest |
-| 데이터 생성 | reportlab, python-docx, python-pptx, openpyxl, Pillow |
+| **언어**·**실행 환경** | Python 3.13, Google Colab, Google Drive |
+| **LLM** | OpenAI API (gpt-4.1-mini, gpt-4.1, Structured Outputs) |
+| **임베딩** | OpenAI Embeddings (text-embedding-3-small, text-embedding-3-large), BAAI/bge-m3 |
+| **벡터 검색** | FAISS (IndexFlatIP) |
+| **어휘**·**패턴 검색** | rank_bm25, Kiwi (kiwipiepy), RapidFuzz, regex |
+| **리랭커** | BAAI/bge-reranker-v2-m3, sentence-transformers (CrossEncoder), PyTorch |
+| **문서 파싱** | PyMuPDF, python-docx, python-pptx, openpyxl, pandas |
+| **OCR**·**이미지 처리** | EasyOCR, OpenCV |
+| **저장**·**캐시** | SQLite, Apache Parquet (pyarrow), NumPy |
+| **데이터 분석**·**통계** | NumPy, pandas |
+| **시각화** | Matplotlib |
+| **웹 앱**·**배포** | Streamlit, Cloudflare Tunnel (cloudflared) |
+| **테스트** | pytest |
+| **가상 데이터 생성** | ReportLab, Pillow, python-docx, python-pptx, openpyxl |
