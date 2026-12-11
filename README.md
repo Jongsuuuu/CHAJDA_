@@ -69,8 +69,7 @@ PDF, 스캔본, 엑셀, 회의록, 이미지처럼 형식이 다양한 사내 �
 | **2천 자 안 적중률** (hit@2kchars) | **1.000** | 상위 조각을 2,000자까지 이어 붙였을 때 그 안에 근거가 들어 있는 비율 |
 | **패턴 검색 재현율** | **1.000** (정규식 11문항) | "전화번호가 들어간 모든 문서" 같은 목록 요청을 정규식 검색으로 보내, 그 패턴이 들어 있는 문서를 빠짐없이 찾은 비율 (정답을 '패턴이 들어 있는 문서'로 정의해 정규식 경로로 가면 1.0이 됨, [9-2](#9-2-정규식-질의)) |
 
-<!-- [그림 1/12] docs/figures/design_effects.png -->
-<img width="700" alt="설계별 검색 개선 효과" src="docs/figures/design_effects.png" />
+<img width="700" alt="design_effects" src="https://github.com/user-attachments/assets/65e33dfa-ef56-4c27-9d18-b9842634cddf" />
 
 위 그림은 설계 요소별로 적용 전(회색)과 적용 후(파란색)의 MRR@10을 보여 줍니다. 다섯 항목 모두 95% 신뢰구간이 0을 포함하지 않고 부호 뒤집기 순열 검정의 p값도 0.05보다 작아, **우연으로 보기 어려운 개선**입니다.
 
@@ -110,8 +109,7 @@ PDF, 스캔본, 엑셀, 회의록, 이미지처럼 형식이 다양한 사내 �
 
 ## 3. 시스템 구성
 
-<!-- [그림 2/12] docs/architecture.png -->
-<img width="700" alt="시스템 아키텍처" src="docs/architecture.png" />
+<img width="700" alt="architecture" src="https://github.com/user-attachments/assets/b6a13540-d09f-4ddf-b498-220c73ce9fa8" />
 
 서비스 경로는 **적재 → 인덱스 → 검색 → 답변 → 인터페이스**의 다섯 단계입니다. 적재와 인덱스는 앱이 시작할 때 바뀐 파일만 처리하고, 검색과 답변은 질문마다 실행됩니다. 그 아래의 **자동 최적화·평가**는 노트북에서만 실행되며, 고른 설정을 `tuned_config.json`으로 저장해 서비스가 시작할 때 한 번 읽게 합니다.
 
