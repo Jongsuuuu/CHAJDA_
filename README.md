@@ -442,9 +442,11 @@ k는 RRF 원 논문(Cormack 외, 2009)의 기본값인 **60**을 씁니다. 자�
 
 ### 6-1. 접속 화면
 
-<img width="600" alt="접속 비밀번호 화면" src="docs/screenshots/capture_01_login.png" />
+<img width="700" alt="capture_01_login" src="https://github.com/user-attachments/assets/6e07b19a-bcf5-4263-b2a3-d91678c40f3f" />
 
-앱 접속 시 가장 먼저 나오는 비밀번호 입력 화면. 비밀번호는 노트북 실행마다 새로 생성하거나 Colab 보안 비밀에 등록한 값 사용
+앱 접속 시 가장 먼저 나오는 비밀번호 입력 화면
+
+비밀번호는 노트북 실행마다 새로 생성하거나 Google Colab 보안 비밀에 등록한 값 사용
 
 ### 6-2. 첫 화면과 검색 범위 설정
 
