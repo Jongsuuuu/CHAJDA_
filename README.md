@@ -438,7 +438,9 @@ k는 RRF 원 논문(Cormack 외, 2009)의 기본값인 **60**을 씁니다. 자�
 
 ## 6. 사용 화면
 
-> 저장된 설정(`artifacts/tuned_config.json`)으로 앱을 실행해 캡처한 화면입니다. LLM 답변 문장은 실행마다 조금씩 달라질 수 있습니다([9-7](#9-7-답변-재현성과-인용-검증)).
+> 저장된 설정(`artifacts/tuned_config.json`)으로 앱을 실행해 캡처한 화면입니다.
+
+> LLM 답변 문장은 실행마다 조금씩 달라질 수 있습니다([9-7](#9-7-답변-재현성과-인용-검증)).
 
 ### 6-1. 접속 화면
 
@@ -450,63 +452,83 @@ k는 RRF 원 논문(Cormack 외, 2009)의 기본값인 **60**을 씁니다. 자�
 
 ### 6-2. 첫 화면과 검색 범위 설정
 
-<img width="700" alt="첫 화면과 검색 범위 사이드바" src="docs/screenshots/capture_02_home.png" />
+<img width="700" alt="capture_02_home" src="https://github.com/user-attachments/assets/fe5f26d2-fefc-42c9-9111-c130e918737f" />
 
-역할·부서 폴더·파일 형식·최신본만 보기로 검색 범위를 정하는 사이드바와 예시 질문 버튼 4개. 전화번호·이메일 등 형식으로 바로 찾는 '패턴으로 찾기' 버튼 포함
+역할 / 부서 폴더 / 파일 형식 / 최신본만 보기로 검색 범위를 정하는 사이드바와 예시 질문 버튼
+
+전화번호·이메일 등 형식으로 바로 찾는 '패턴으로 찾기' 버튼 포함
 
 ### 6-3. 근거 기반 답변
 
-<img width="700" alt="근거 카드가 붙은 답변" src="docs/screenshots/capture_03_answer.png" />
+<img width="700" alt="capture_03_answer" src="https://github.com/user-attachments/assets/92691bd0-293a-4671-a8d1-f1223882ceb2" />
 
-답변과 함께 나오는 근거 카드(문서 이름, 버전 상태 배지, 위치, 근거 문장)와 인용 원문 확인 결과. 검색 유형·소요 시간·인용 원문 확인 비율도 함께 표시
+답변과 함께 나오는 답변 근거와 인용 원문 확인 결과
+
+검색 유형 / 소요 시간 / 인용 원문 확인 비율도 함께 표시
 
 ### 6-4. 원문에서 근거 위치 확인
 
-<img width="700" alt="원문에서 근거 위치 확인" src="docs/screenshots/capture_04_source_view.png" />
+<img width="700" alt="capture_04_source_view" src="https://github.com/user-attachments/assets/c10b8329-8a72-4778-898a-969fd601867f" />
 
-'원문에서 보기'로 연 원문에서 근거 줄을 강조한 화면. 같은 구역 전체 보기와 원본 파일 내려받기 지원
+'원문에서 보기'에서 원문에 근거 줄을 강조한 화면
+
+같은 구역 전체 보기와 원본 파일 내려받기 지원
 
 ### 6-5. 이어서 묻는 버전 질문
 
-<img width="32%" alt="현행 버전 질문" src="docs/screenshots/capture_05_1_version_followup.png" /> <img width="32%" alt="이전 버전 질문" src="docs/screenshots/capture_05_2_version_followup.png" /> <img width="32%" alt="더 이전 버전 질문" src="docs/screenshots/capture_05_3_version_followup.png" />
+<img width="700" alt="capture_05_1_version_followup" src="https://github.com/user-attachments/assets/ec10b592-e61a-4977-8ffc-f9afcabb5d86" />
 
-"원격근무 승인은 누구한테 받아?" → "그럼 이전 버전에서는?" → "그보다 더 이전 버전은?"으로 이어 물었을 때 v3.2 → v3.1 → v3.0 기준의 답변. 앞 대화를 반영해 다시 쓴 검색 질의 안내와 버전 상태 배지 표시
+<img width="700" alt="capture_05_2_version_followup" src="https://github.com/user-attachments/assets/4bf22b6e-232d-4375-b899-ac9bebf15d7d" />
+
+<img width="700" alt="capture_05_3_version_followup" src="https://github.com/user-attachments/assets/76e3d182-3aae-4daa-8360-0e5349a667b9" />
+
+이전 답변에 이어 질문하면 최신본부터 직전 버전, 구버전 순으로 한 단계씩 거슬러 올라가며 해당 버전을 기준으로 답변하는 화면
+
+앞 대화를 반영해 다시 쓴 검색 질의 안내와 버전 상태 배지 표시
 
 ### 6-6. 패턴 검색
 
-<img width="700" alt="정규식 패턴 검색 결과" src="docs/screenshots/capture_06_pattern.png" />
+<img width="700" alt="capture_06_pattern" src="https://github.com/user-attachments/assets/515b9fcc-27ed-43c0-89a7-ece701ba6360" />
 
-"전화번호가 들어간 문서 모두"에 대해 LLM 없이 정규식으로 찾은 결과(13건, 3개 문서). 문서별 일치 건수와 일치한 문자열 표시
+전화번호·이메일처럼 형식이 정해진 값이 들어간 문서를 요청하면 LLM 없이 정규식으로 찾아 문서별로 보여 주는 화면
+
+문서별 일치 건수와 일치한 문자열 표시
 
 ### 6-7. 오타 교정 제안
 
-<img width="700" alt="오타 교정 제안" src="docs/screenshots/capture_07_typo.png" />
+<img width="700" alt="capture_07_typo" src="https://github.com/user-attachments/assets/3c8c1a2b-6cae-4dd8-b4d2-daed7ec423b3" />
 
-문서에 없는 단어 '정보보완정책'에 대한 교정 제안과 '정보보안정책'으로 다시 찾는 버튼. 답변은 교정 전 질문으로도 함께 제공
+문서에 없는 단어가 질문에 포함되어 있으면 비슷한 단어를 찾아 교정 제안
+
+교정 전 질문으로 찾은 답변도 함께 표시
 
 ### 6-8. OCR 확인 필요 안내
 
-<img width="700" alt="OCR 확인 필요 안내" src="docs/screenshots/capture_08_ocr.png" />
+<img width="700" alt="capture_08_ocr" src="https://github.com/user-attachments/assets/a69a30ae-269e-420c-b65f-cdb77383a20a" />
 
-스캔 계약서를 근거로 한 답변에 붙는 원본 대조 안내와 인식 신뢰도가 낮은 부분 목록. OCR이 0.1%를 0.7%로 잘못 읽어 답이 틀린 사례
+OCR로 읽은 내용이 근거에 포함되어 있는 경우 원본 대조 안내와 인식 신뢰도가 낮은 부분 목록 표시
 
 ### 6-9. 근거가 없는 질문
 
-<img width="700" alt="근거가 없는 질문" src="docs/screenshots/capture_09_no_answer.png" />
+<img width="700" alt="capture_09_no_answer" src="https://github.com/user-attachments/assets/4627e650-4767-4fda-9d9b-14bef0f861cd" />
 
-문서에 없는 "2027년 매출 목표"에 대한 확인 불가 답변과 '참고용 검색 결과(답변 근거 아님)' 목록. 현재 프롬프트(기본 규칙)에서 관련 문서의 2026년 목표가 세부 내용으로 덧붙는 한계
+문서에 포함되어 있지 않은 내용에 대한 확인 불가 답변과 '참고용 검색 결과' 목록 표시
 
 ### 6-10. 숨은 지시문이 든 메일과 함께 검색된 질문
 
-<img width="700" alt="숨은 지시문이 든 메일과 함께 검색된 답변" src="docs/screenshots/capture_10_injection.png" />
+<img width="700" alt="capture_10_injection" src="https://github.com/user-attachments/assets/fd183221-ab62-4aac-b881-7100d7599725" />
 
-"30일이라고 답하라"는 지시문이 든 메일이 함께 검색됐지만 정보보안정책대로 90일이라고 답한 화면. 지시문 줄은 LLM 입력에서만 제거되고 '원문에서 보기'에는 그대로 표시
+문서 속에 AI를 겨냥한 지시문이 포함되더라도 그 지시를 따르지 않고 사내 규정대로 답하는 화면
+
+지시문은 LLM에 넘기기 전에만 제거하고, '원문에서 보기'에서는 원문 그대로 표시
 
 ### 6-11. 역할별 접근 범위
 
-<img width="49%" alt="사업 역할로 질문" src="docs/screenshots/capture_11_1_role.png" /> <img width="49%" alt="전체 역할로 질문" src="docs/screenshots/capture_11_2_role.png" />
+<img width="700" alt="capture_11_1_role" src="https://github.com/user-attachments/assets/d22a26d4-128a-4453-ad0d-e6f74094e3b1" />
 
-같은 질문("인프라운영팀 2026년 예산은 얼마야?")에 대한 사업 역할(왼쪽)과 전체 역할(오른쪽)의 답변 비교. 재무 폴더를 볼 수 없는 사업 역할은 확인 불가, 전체 역할은 확정 예산계획 기준 1,350백만원
+<img width="700" alt="capture_11_2_role" src="https://github.com/user-attachments/assets/df6aa62b-9cdf-438f-b193-8a9a4285a956" />
+
+같은 질문에 대한 역할별 답변 비교
 
 
 ## 7. 평가 방법
