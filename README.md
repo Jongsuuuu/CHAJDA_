@@ -4,11 +4,7 @@
 
 **사내 비정형 문서에서 질문 유형에 맞게 검색해 최신 근거를 찾고, 원문 인용까지 확인해 답하는 한국어 RAG 시스템**
 
-PDF, 스캔본, 엑셀, 회의록, 이미지처럼 형식이 제각각인 사내 문서를 적재한 뒤, 질문 유형에 따라 검색 방식을 바꿔 근거를 찾습니다. 같은 문서의 여러 버전이 함께 있으면 질문이 가리키는 버전을 앞에 놓고, 답변에는 어느 문서의 어느 부분을 보고 답했는지 원문 인용을 붙인 뒤 그 인용이 실제 원문에 있는지 코드로 다시 확인합니다.
-
-청크 크기, 임베딩 모델, 리랭커 후보 수, 프롬프트 같은 설정은 사람이 고르지 않고 **자동 최적화**로 정했습니다. 자동 최적화는 후보 설정을 같은 평가 문항으로 비교하되, 평균이 가장 높은 후보를 고르는 대신 부트스트랩 신뢰구간과 순열 검정으로 "확실히 나쁜" 후보만 걸러 내고, 차이가 확실하지 않으면 현재 값이나 비용이 낮은 값을 남깁니다. 평가 문항이 80개 남짓이라 우연한 차이를 개선으로 착각하지 않기 위해서입니다.
-
-> 모든 문서와 평가 문항은 **Claude로 만든 가상 기업 (주)세온테크의 문서**이며, 실제 사내 문서로는 검증하지 않았습니다. 이 README의 수치는 `results/`와 `artifacts/tuned_config.json`에 저장된 한 번의 실행(2026-12-10, Colab T4 GPU) 결과입니다.
+PDF, 스캔본, 엑셀, 회의록, 이미지처럼 형식이 제각각인 사내 문서를 적재한 뒤, 질문 유형에 따라 검색 방식을 바꿔 근거를 찾습니다. 같은 문서의 여러 버전이 함께 있으면 질문이 가리키는 버전을 앞에 놓고, 답변에는 어떤 문서의 어느 부분을 보고 답했는지 원문 인용을 붙인 뒤 그 인용이 실제 원문에 있는지 코드로 다시 확인합니다.
 
 
 ## 목차
@@ -1369,18 +1365,19 @@ CHAJDA/
 
 ## 14. 기술 스택
 
-| 구분 | 최종 구성에서 사용 | 비교 실험에서만 사용 |
-|---|---|---|
-| 실행 환경 | Google Colab(Tesla T4), Google Drive, Python 3.13 | |
-| LLM | OpenAI gpt-4.1-mini(답변, 후속 질문 재작성) | gpt-4.1(채점, 바꿔 쓴 질문 생성), gpt-4.1-mini(LLM 라우터) |
-| 임베딩·벡터 검색 | text-embedding-3-small, FAISS(IndexFlatIP) | text-embedding-3-large, BAAI/bge-m3 |
-| 리랭커 | BAAI/bge-reranker-v2-m3(sentence-transformers CrossEncoder, fp16) | |
-| 한국어 처리·어휘 검색 | Kiwi(kiwipiepy), rank_bm25, rapidfuzz, regex | |
-| 문서 파싱 | PyMuPDF(본문·표), python-docx, python-pptx, openpyxl(+자체 수식 평가기), pandas | |
-| OCR | EasyOCR(한국어·영어), OpenCV(테두리 상자 검출) | |
-| 캐시·저장 | SQLite, Parquet(pyarrow), NumPy | |
-| 평가·통계 | NumPy·pandas 기반 부트스트랩, 부호 뒤집기 순열 검정, Holm 보정 | |
-| 결과 시각화 | matplotlib | |
-| 인터페이스 | Streamlit, Cloudflare Tunnel(cloudflared) | |
-| 테스트 | pytest | |
-| 데이터 생성 | reportlab, python-docx, python-pptx, openpyxl, Pillow | |
+| 구분 | 기술 |
+|---|---|
+| **언어**·**실행 환경** | Python 3.13, Google Colab, Google Drive |
+| **LLM** | OpenAI API (gpt-4.1-mini, gpt-4.1, Structured Outputs) |
+| **임베딩** | OpenAI Embeddings (text-embedding-3-small, text-embedding-3-large), BAAI/bge-m3 |
+| **벡터 검색** | FAISS (IndexFlatIP) |
+| **어휘**·**패턴 검색** | rank_bm25, Kiwi (kiwipiepy), RapidFuzz, regex |
+| **리랭커** | BAAI/bge-reranker-v2-m3, sentence-transformers (CrossEncoder), PyTorch |
+| **문서 파싱** | PyMuPDF, python-docx, python-pptx, openpyxl, pandas |
+| **OCR**·**이미지 처리** | EasyOCR, OpenCV |
+| **저장**·**캐시** | SQLite, Apache Parquet (pyarrow), NumPy |
+| **데이터 분석**·**통계** | NumPy, pandas |
+| **시각화** | Matplotlib |
+| **웹 앱**·**배포** | Streamlit, Cloudflare Tunnel (cloudflared) |
+| **테스트** | pytest |
+| **가상 데이터 생성** | ReportLab, Pillow, python-docx, python-pptx, openpyxl |
