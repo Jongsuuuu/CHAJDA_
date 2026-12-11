@@ -1,0 +1,5 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5·전체,hit@2kchars·전체,recall@5_ok,hit@2kchars_ok
+BM25 0.7 · Dense 1.0,0.8296,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,0.2388,True,False,0.0,0,0.925,✓,0.9198,0.963,True,True
+BM25 1.0 · Dense 1.0,0.8434,0.8638,0.0138,"[+0.001, +0.034]",0.1194,0.3581,4,1,1.0,True,True,0.0,0,0.01,,0.9259,0.963,True,True
+BM25 0.5 · Dense 1.0,0.8212,0.8465,-0.0084,"[-0.025, +0.001]",0.5109,1.0,1,2,0.0888,True,False,0.0,0,,,0.9198,0.963,True,True
+BM25 1.0 · Dense 0.7,0.8412,0.8621,0.0115,"[-0.020, +0.044]",0.5387,1.0,6,3,1.0,True,False,0.0,0,0.065,,0.9259,0.9753,True,True

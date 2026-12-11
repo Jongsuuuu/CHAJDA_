@@ -1,0 +1,5 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5,hit@2kchars,recall@5_ok,hit@2kchars_ok
+k=60,0.8531,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,1.0,True,True,0.0,0,1.0,✓,0.9198,0.963,True,True
+k=10,0.8463,0.8463,-0.0068,"[-0.023, +0.004]",0.3775,1.0,2,3,1.0,True,False,0.0,0,,,0.9259,0.9753,True,True
+k=30,0.8469,0.8469,-0.0062,"[-0.019, +0.000]",1.0,1.0,0,1,1.0,True,True,0.0,0,,,0.9198,0.963,True,True
+k=100,0.8468,0.8468,-0.0063,"[-0.019, +0.000]",0.5043,1.0,0,2,1.0,True,True,0.0,0,,,0.9198,0.963,True,True

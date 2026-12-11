@@ -1,0 +1,5 @@
+﻿scenario,parsed_files,seconds_median,seconds_max,chunks,re_embed_chunks,correct,runs
+최초 전체 적재,52,8.96,15.443,166,166,,3
+변경 없음 (재실행),0,0.015,0.019,166,0,,3
+수정1·추가1·삭제1 (증분),2,0.037,0.04,166,2,True,3
+같은 변경을 전체 재처리,52,7.738,8.118,166,166,,3

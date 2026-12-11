@@ -1,0 +1,4 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5,hit@2kchars,recall@5_ok,hit@2kchars_ok
+400자,0.8222,0.8222,-0.0309,"[-0.070, +0.003]",0.1212,0.2424,3,7,0.2424,True,False,194.0057,0,,,0.9198,0.963,True,True
+700자,0.8531,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,1.0,True,True,197.0843,0,1.0,✓,0.9198,0.963,True,True
+1000자,0.8531,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,1.0,True,True,197.0843,0,,,0.9198,0.963,True,True

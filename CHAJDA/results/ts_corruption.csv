@@ -1,0 +1,9 @@
+﻿깨뜨린 파일,force,복구,감지한 손상 파일,전체 재처리,초,오류
+chunks.parquet,False,True,chunks.parquet,True,0.063,
+chunks.parquet,True,True,chunks.parquet,True,0.052,
+docs.parquet,False,True,docs.parquet,True,0.051,
+docs.parquet,True,True,docs.parquet,True,0.066,
+sections.parquet,False,True,sections.parquet,True,0.073,
+sections.parquet,True,True,sections.parquet,True,0.058,
+manifest.json,False,True,manifest.json,True,0.063,
+manifest.json,True,True,manifest.json,True,0.076,
