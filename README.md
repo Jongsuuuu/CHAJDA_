@@ -1,4 +1,4 @@
-<img width="2200" height="1120" alt="design_effects" src="https://github.com/user-attachments/assets/0cc22b2c-b3dc-45cf-b5c7-d64b643cee38" /># <mark>찾다</mark> (CHAJDA)
+# <mark>찾다</mark> (CHAJDA)
 
 **사내 비정형 문서에서 질문 유형에 맞게 검색해 최신 확정본을 기준으로 근거를 찾고, 원문 인용까지 확인해 답하는 한국어 RAG 시스템**
 
