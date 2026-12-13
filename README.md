@@ -1128,55 +1128,74 @@ python dev/smoke_notebook.py
 
 ```
 CHAJDA/
-├── CHAJDA.ipynb            Colab 실행 노트북 (적재, 자동 최적화, 평가, 앱 실행)
-├── app.py                  Streamlit 앱 (접속 비밀번호, 역할 선택, 근거 카드, 원문 보기)
-├── requirements.txt
-├── requirements-dev.txt    테스트·데이터 생성용 추가 패키지
-├── chajda/
-│   ├── config.py           설정 기본값, 튜닝 결과(tuned_config.json) 읽기·저장
-│   ├── system.py           설정 하나로 검색기·리랭커·앱을 만드는 함수 (노트북과 앱이 공유)
-│   ├── tuning.py           자동 최적화 (단계 정의, 결정 규칙, 선택 안정성·반분 교차검증)
-│   ├── text.py             정규화, Kiwi 토큰화, 자모 분해, 인용 비교용 정규화
-│   ├── parsers.py          형식별 파서, 문서 메타데이터(시행일, 버전, 초안, 문서군)
-│   ├── xlformula.py        계산값이 없는 엑셀 수식 셀을 계산하는 평가기
-│   ├── ocr.py              EasyOCR 래퍼, 원시 OCR 결과 캐시, 인식 신뢰도
-│   ├── layout.py           OCR 읽기 순서 복원 (테두리 상자, 재귀 XY-cut)
-│   ├── chunking.py         구조 기반·고정 길이 청킹
-│   ├── ingest.py           증분 동기화, 매니페스트, 원자적 저장, 손상 복구
-│   ├── embedders.py        OpenAI·로컬 임베딩, 임베딩 캐시
-│   ├── retrievers.py       BM25, Fuzzy, Regex(시간 제한), Dense, RRF, 리랭커
-│   ├── router.py           규칙·LLM 라우터, 자연어 패턴 인식, 가중치, 버전 범위 판별
-│   ├── pipeline.py         검색기(버전 인식, 필터, 역할 제한, 교정 제안, 정규식 안전 검사, 문서 단위 결과), 질의응답, 대상 버전 계산
-│   ├── llm.py              OpenAI 호출, 재시도, 캐시, 병렬 처리, 사용량 집계
-│   ├── generator.py        프롬프트, 답변 스키마, 지시문 제거·표시, 인용 검증, OCR 확인 안내, 출력 이스케이프
-│   ├── evidence.py         근거 위치(페이지·줄·표 행) 계산, 원문 보기용 구역 복원
-│   ├── evaluation.py       검색·답변 지표, LLM 채점, 짝지은 부트스트랩·순열 검정, 오답 분석
-│   ├── experiments.py      비교·구성 요소 제거·버전·추가 실험
-│   └── report.py           결과 CSV, summary.md 저장
-├── tests/                  회귀 테스트 (test_core, test_parsers, test_ingest, test_tuning, test_review_fixes)와 가짜 구성 요소(fakes.py)
-├── data/                   가상 기업 문서 52개 (부서 폴더 11개)
+├── CHAJDA.ipynb                # 메인 노트북: 적재 · 최적화 · 평가 · 앱 실행
+├── calculate_cost.ipynb        # 지연 · 비용 실측
+├── app.py                      # Streamlit 앱: 로그인 · 역할 · 근거 카드 · 원문 보기
+├── requirements.txt            # 실행 패키지
+├── requirements-dev.txt        # 테스트 · 데이터 생성 패키지
+│
+├── chajda/                     # 핵심 패키지
+│   ├── __init__.py
+│   ├── config.py               # [설정] 기본값 · 튜닝 결과 로드/저장
+│   ├── system.py               # [설정] 검색기 · 리랭커 · 앱 조립 (노트북 · 앱 공용)
+│   ├── parsers.py              # [적재] 형식별 파서 · 시행일/버전/초안 인식
+│   ├── xlformula.py            # [적재] 엑셀 수식 계산
+│   ├── ocr.py                  # [적재] EasyOCR · 결과 캐시 · 신뢰도
+│   ├── layout.py               # [적재] OCR 읽기 순서 복원 (XY-cut)
+│   ├── chunking.py             # [적재] 구조 기반 · 고정 길이 청킹
+│   ├── ingest.py               # [적재] 증분 동기화 · 원자적 저장 · 손상 복구
+│   ├── text.py                 # [인덱스] 정규화 · Kiwi 토큰화 · 자모 분해
+│   ├── embedders.py            # [인덱스] OpenAI · 로컬 임베딩 · 캐시
+│   ├── retrievers.py           # [검색] BM25 · Fuzzy · Regex · Dense · RRF · 리랭커
+│   ├── router.py               # [검색] 질의 유형 분류 · 버전 범위 판별
+│   ├── pipeline.py             # [검색] 버전 정렬 · 필터/역할 · 질의응답 흐름
+│   ├── llm.py                  # [답변] OpenAI 호출 · 재시도 · 캐시
+│   ├── generator.py            # [답변] 프롬프트 · 지시문 제거 · 인용 검증
+│   ├── evidence.py             # [화면] 근거 위치 · 원문 보기
+│   ├── tuning.py               # [최적화] 단계별 후보 비교 · 결정 규칙
+│   ├── evaluation.py           # [평가] 검색/답변 지표 · LLM 채점 · 통계 검정
+│   ├── experiments.py          # [평가] 방식 비교 · 요소 제거 · 버전 실험
+│   └── report.py               # [평가] 결과 CSV · summary.md 저장
+│
+├── tests/                      # 회귀 테스트 137개 (API 없이 실행)
+│   ├── test_core.py            # 라우터 · 버전 · 인용 · 정규식 · 검색
+│   ├── test_parsers.py         # 형식별 파싱 · OCR 레이아웃
+│   ├── test_ingest.py          # 증분 적재 · 손상 복구
+│   ├── test_tuning.py          # 결정 규칙 · 자동 최적화
+│   ├── test_review_fixes.py    # 버그 수정 회귀
+│   └── fakes.py                # 가짜 임베더 · LLM
+│
+├── data/                       # 가상 기업 문서 52개 (부서 폴더 11개)
 ├── eval/
-│   ├── qa_set.jsonl        평가셋 100문항
-│   ├── qa_paraphrase.jsonl 바꿔 쓴 질문 81문항 (노트북이 생성, 보류 세트)
-│   └── ocr_ground_truth.json  OCR 정확도 측정용 원문
-├── dev/
-│   ├── facts.py            문서·평가셋이 함께 쓰는 수치
-│   ├── make_dataset.py     가상 기업 문서 생성 (writers.py 사용)
-│   ├── make_qa.py          평가셋 생성
-│   ├── build_notebook.py   CHAJDA.ipynb 생성
-│   ├── smoke_notebook.py   API 없이 노트북 전체 흐름 확인
-│   ├── draw_architecture.py  아키텍처 그림 생성
-│   ├── make_readme_figures.py  README 그림(docs/figures/) 생성
-│   └── fonts/              나눔고딕 글꼴
+│   ├── qa_set.jsonl            # 평가셋 100문항
+│   ├── qa_paraphrase.jsonl     # 바꿔 쓴 질문 81문항 (보류 세트)
+│   └── ocr_ground_truth.json   # OCR 정답 원문
+│
+├── dev/                        # 개발용 스크립트
+│   ├── facts.py                # 공통 수치 (문서 · 평가셋)
+│   ├── make_dataset.py         # 가상 문서 생성
+│   ├── writers.py              # 형식별 문서 작성 도구
+│   ├── make_qa.py              # 평가셋 생성
+│   ├── build_notebook.py       # 노트북 생성
+│   ├── smoke_notebook.py       # API 없이 노트북 흐름 점검
+│   ├── draw_architecture.py    # 아키텍처 그림 생성
+│   └── fonts/                  # 나눔고딕
+│
 ├── docs/
-│   ├── architecture.png    아키텍처 그림
-│   ├── figures/            README 그림
-│   └── screenshots/        앱 화면 캡처
-├── artifacts/              적재 결과, 캐시, 자동 최적화 결과(tuned_config.json)
-└── results/                실험 결과 CSV, 그림(figures/), summary.md (실행 시 생성)
+│   ├── architecture.png        # 아키텍처 그림
+│   ├── figures/                # README 그림
+│   └── screenshots/            # 앱 화면 캡처
+│
+├── artifacts/                  # 적재 결과 · 캐시 · 벡터 · tuned_config.json
+├── results/                    # 실험 결과 CSV · 그림 · summary.md
+└── cost/                       # 지연 · 비용 측정 결과
 ```
 
-> `docs/figures/`의 그림은 README용이라 노트북을 다시 실행해도 덮어쓰이지 않습니다. `results/`의 수치가 바뀌었다면 저장소 루트에서 `python dev/make_readme_figures.py`로 다시 만들고, 아키텍처 그림은 `python dev/draw_architecture.py docs/architecture.png`로 만듭니다.
+> - `CHAJDA.ipynb`는 `dev/build_notebook.py`가 생성합니다. 노트북을 바꿀 때는 빌더를 고친 뒤 다시 생성합니다.
+> - `artifacts/tuned_config.json`은 서비스 설정입니다. 앱과 노트북이 이 값을 기본값 위에 덮어써서 사용합니다.
+> - `artifacts/`, `results/`, `cost/`는 실행하면 생기거나 갱신되는 폴더입니다. `artifacts/`를 지우면 캐시와 튜닝 설정이 함께 사라져, 다시 실행할 때 시간과 API 비용이 들고 설정도 기본값으로 돌아갑니다.
+> - `dev/`는 데이터·평가셋·노트북을 다시 만들 때만 씁니다. 앱 실행에는 필요 없습니다.
+> - `docs/` 이미지는 노트북을 다시 실행해도 바뀌지 않습니다. 실행 중 생성되는 이미지는 `results/figures/`에 저장됩니다.
 
 
 ## 13. 한계와 개선 방향
