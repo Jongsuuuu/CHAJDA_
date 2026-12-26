@@ -1,0 +1,448 @@
+{
+  "schema": 2,
+  "saved_at": "2026-12-10 03:40:14",
+  "values": {
+    "pdf_table_mode": "dedup",
+    "ocr_layout": "frames",
+    "chunk_mode": "structure",
+    "chunk_chars": 700,
+    "chunk_overlap": 100,
+    "table_rows_per_chunk": 12,
+    "chunk_prefix": true,
+    "embed_model": "text-embedding-3-small",
+    "tokenizer": "kiwi",
+    "fuzzy_mode": "jamo",
+    "rrf_k": 60,
+    "route_weights": {
+      "keyword": {
+        "bm25": 1.0,
+        "fuzzy": 0.6,
+        "dense": 0.7
+      },
+      "question": {
+        "bm25": 0.7,
+        "dense": 1.0
+      },
+      "regex": {
+        "regex": 1.0
+      }
+    },
+    "use_reranker": true,
+    "candidate_k": 30,
+    "version_aware": true,
+    "context_k": 6,
+    "prompt": "basic",
+    "injection_guard": "strip",
+    "router": "rule"
+  },
+  "decisions": [
+    {
+      "stage": "pdf_table",
+      "title": "PDF 표 처리",
+      "chosen": "dedup",
+      "incumbent": "dedup",
+      "best": "dedup",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.923) → 유지 (판정 문항 28개)",
+      "n_questions": 28,
+      "selected_freq": 0.985,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "ocr_layout",
+      "title": "OCR 줄 조립",
+      "chosen": "frames",
+      "incumbent": "frames",
+      "best": "frames",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.812) → 유지 (판정 문항 8개)",
+      "n_questions": 8,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "chunk_mode",
+      "title": "청킹 방식",
+      "chosen": "structure",
+      "incumbent": "structure",
+      "best": "structure",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.853) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "chunk_chars",
+      "title": "청크 크기(본문)",
+      "chosen": "700자",
+      "incumbent": "700자",
+      "best": "700자",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.853) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "table_rows",
+      "title": "표 청크 행 수",
+      "chosen": "12행",
+      "incumbent": "12행",
+      "best": "24행",
+      "changed": {},
+      "reason": "최고 후보 [24행]가 MRR@10 +0.001 [+0.000, +0.003]만큼 높지만 확실한 차이 아님(보정 p=1.000) → 현재 값 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "chunk_prefix",
+      "title": "청크 접두어",
+      "chosen": "접두어 있음",
+      "incumbent": "접두어 있음",
+      "best": "접두어 있음",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.853) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 0.995,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "embedding",
+      "title": "임베딩 모델",
+      "chosen": "text-embedding-3-small",
+      "incumbent": "text-embedding-3-small",
+      "best": "BAAI/bge-m3",
+      "changed": {},
+      "reason": "최고 후보 [BAAI/bge-m3]가 MRR@10 +0.033 [-0.020, +0.095]만큼 높지만 확실한 차이 아님(보정 p=0.537) → 현재 값 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 0.67,
+      "cv": {
+        "in_sample_gain": 0.0027,
+        "held_out_gain": -0.0007,
+        "split_agreement": 0.97
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "tokenizer",
+      "title": "BM25 토큰화",
+      "chosen": "kiwi",
+      "incumbent": "kiwi",
+      "best": "kiwi",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.853) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "fuzzy",
+      "title": "오타 검색(Fuzzy) 가중치",
+      "chosen": "fuzzy 0.6",
+      "incumbent": "fuzzy 0.6",
+      "best": "fuzzy 0.6",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.935) → 유지 (판정 문항 18개)",
+      "n_questions": 18,
+      "selected_freq": 0.995,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "rrf_k",
+      "title": "RRF k",
+      "chosen": "k=60",
+      "incumbent": "k=60",
+      "best": "k=60",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.853) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "route_weights",
+      "title": "질문 라우트 가중치",
+      "chosen": "BM25 0.7 · Dense 1.0",
+      "incumbent": "BM25 0.7 · Dense 1.0",
+      "best": "BM25 1.0 · Dense 1.0",
+      "changed": {},
+      "reason": "최고 후보 [BM25 1.0 · Dense 1.0]가 MRR@10 +0.014 [+0.001, +0.034]만큼 높지만 확실한 차이 아님(보정 p=0.239) → 현재 값 유지 (판정 문항 63개)",
+      "n_questions": 63,
+      "selected_freq": 0.925,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "reranker",
+      "title": "리랭커·후보 수",
+      "chosen": "리랭커 · 후보 30",
+      "incumbent": "리랭커 없음",
+      "best": "리랭커 · 후보 50",
+      "changed": {
+        "use_reranker": [
+          false,
+          true
+        ]
+      },
+      "reason": "현재 값이 최고 후보보다 확실히 낮음(보정 p=0.035) → [리랭커 · 후보 30] 채택, MRR@10 +0.071 [+0.020, +0.127] (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 0.165,
+      "cv": {
+        "in_sample_gain": 0.0253,
+        "held_out_gain": 0.0071,
+        "split_agreement": 0.06
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "version_aware",
+      "title": "버전 인식 정렬",
+      "chosen": "켬",
+      "incumbent": "켬",
+      "best": "켬",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.889) → 유지 (판정 문항 9개)",
+      "n_questions": 9,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "router",
+      "title": "질의 라우터",
+      "chosen": "규칙",
+      "incumbent": "규칙",
+      "best": "규칙",
+      "changed": {},
+      "reason": "현재 값이 MRR@10 최고(0.924) → 유지 (전체 문항)",
+      "n_questions": 81,
+      "selected_freq": 1.0,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "context_k",
+      "title": "LLM에 넘기는 청크 수",
+      "chosen": "6개",
+      "incumbent": "6개",
+      "best": "6개",
+      "changed": {},
+      "reason": "현재 값이 답변 점수 최고(0.983) → 유지 (전체 문항)",
+      "n_questions": 89,
+      "selected_freq": 0.87,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": -0.0067,
+        "split_agreement": 0.88
+      },
+      "skipped": ""
+    },
+    {
+      "stage": "prompt",
+      "title": "프롬프트 규칙",
+      "chosen": "기본 규칙",
+      "incumbent": "전체 규칙",
+      "best": "기본 규칙",
+      "changed": {
+        "prompt": [
+          "full",
+          "basic"
+        ]
+      },
+      "reason": "최고 후보 [기본 규칙]와 확실한 차이가 없고 비용이 더 낮음(1.57e+03 vs 현재 1.88e+03) → [기본 규칙] 채택, 현재 값 대비 답변 점수 +0.000 [+0.000, +0.000] (전체 문항)",
+      "n_questions": 89,
+      "selected_freq": 0.995,
+      "cv": {
+        "in_sample_gain": 0.0,
+        "held_out_gain": 0.0,
+        "split_agreement": 1.0
+      },
+      "skipped": ""
+    }
+  ],
+  "changed": {
+    "prompt": [
+      "full",
+      "basic"
+    ]
+  },
+  "stats": {
+    "evaluations": 33,
+    "memo_hits": 17,
+    "seconds": 194.69180125000048,
+    "seconds_total": 197.07485561599992
+  },
+  "reverted": null,
+  "note": "보류 세트 검증은 검색 지표만 대상(답변 단계 결정은 원래 질문으로만 검증)",
+  "heldout": {
+    "level_0": {
+      "0": "원래 질문(선택에 사용)",
+      "1": "원래 질문(선택에 사용)",
+      "2": "원래 질문(선택에 사용)",
+      "3": "원래 질문(선택에 사용)",
+      "4": "바꿔 쓴 질문(보류)",
+      "5": "바꿔 쓴 질문(보류)",
+      "6": "바꿔 쓴 질문(보류)",
+      "7": "바꿔 쓴 질문(보류)"
+    },
+    "metric": {
+      "0": "hit@1",
+      "1": "recall@5",
+      "2": "mrr@10",
+      "3": "hit@2kchars",
+      "4": "hit@1",
+      "5": "recall@5",
+      "6": "mrr@10",
+      "7": "hit@2kchars"
+    },
+    "n": {
+      "0": 80,
+      "1": 80,
+      "2": 80,
+      "3": 80,
+      "4": 80,
+      "5": 80,
+      "6": 80,
+      "7": 80
+    },
+    "base": {
+      "0": 0.888,
+      "1": 0.981,
+      "2": 0.935,
+      "3": 1.0,
+      "4": 0.85,
+      "5": 0.971,
+      "6": 0.909,
+      "7": 0.988
+    },
+    "new": {
+      "0": 0.888,
+      "1": 0.981,
+      "2": 0.935,
+      "3": 1.0,
+      "4": 0.85,
+      "5": 0.971,
+      "6": 0.909,
+      "7": 0.988
+    },
+    "delta": {
+      "0": 0.0,
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0
+    },
+    "ci95": {
+      "0": "[+0.000, +0.000]",
+      "1": "[+0.000, +0.000]",
+      "2": "[+0.000, +0.000]",
+      "3": "[+0.000, +0.000]",
+      "4": "[+0.000, +0.000]",
+      "5": "[+0.000, +0.000]",
+      "6": "[+0.000, +0.000]",
+      "7": "[+0.000, +0.000]"
+    },
+    "p": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0,
+      "4": 1.0,
+      "5": 1.0,
+      "6": 1.0,
+      "7": 1.0
+    },
+    "win": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "loss": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "tie": {
+      "0": 80,
+      "1": 80,
+      "2": 80,
+      "3": 80,
+      "4": 80,
+      "5": 80,
+      "6": 80,
+      "7": 80
+    }
+  }
+}
