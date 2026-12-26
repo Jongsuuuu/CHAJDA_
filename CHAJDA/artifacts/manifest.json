@@ -1,0 +1,373 @@
+{
+  "schema": 3,
+  "parse_key": "[3, 4, \"dedup\", true, [\"raw-2\", [\"ko\", \"en\"], 0.5], \"frames\", 30, [\"utf-8-sig\", \"utf-8\", \"cp949\", \"euc-kr\"], 20000]",
+  "chunk_key": "[\"structure\", 700, 100, 12, true]",
+  "files": {
+    "경영/2025-12-15_4분기_경영회의록.docx": {
+      "md5": "4e691e7380a9fd51f47a4bdbbe2039fd",
+      "size": 37653,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "경영/2025_사업보고서.pdf": {
+      "md5": "984e1266c836bccbf1406df18daca85e",
+      "size": 95640,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 7
+    },
+    "경영/2026_사업전략_발표.pptx": {
+      "md5": "4868f6fe1f6bc499a5647b019f5b7d79",
+      "size": 37600,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 6
+    },
+    "경영/보도자료_2025-09-22_베트남MOU.txt": {
+      "md5": "0347b584695b4d8578a84bcabc55d032",
+      "size": 1072,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "구매/공급계약서_대한정밀_스캔본.pdf": {
+      "md5": "9f4c451b84c14bbea1a8253aafe2b7a6",
+      "size": 217402,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "구매/대한정밀_발신메일_2025-12-03.txt": {
+      "md5": "117c51597bc05160bbac88a8605f069b",
+      "size": 1150,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "구매/재고현황_2025-12.csv": {
+      "md5": "1180668b607b08151b2cc13842ab2610",
+      "size": 494,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "기술/2025-10-20_제품개발_주간회의록.docx": {
+      "md5": "d7f236d985f579906cf335fe53b28c8a",
+      "size": 36746,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "기술/2025-11-03_제품개발_주간회의록.docx": {
+      "md5": "6e328249c9f634ad9ffc3bca0b2512a5",
+      "size": 37288,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "기술/2025-11-10_제품개발_주간회의록.docx": {
+      "md5": "cd64af6d5326c8bee206eb19a09a0022",
+      "size": 36780,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "기술/2025-11-17_제품개발_주간회의록.docx": {
+      "md5": "721478f301abfd9a90e95e2d487769e8",
+      "size": 36716,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "기술/SEON_API_연동가이드_v1.3.md": {
+      "md5": "70c86beff5e05c79180265eea52a16e7",
+      "size": 1253,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "기술/사내_기술용어집.txt": {
+      "md5": "f685383755899235192c9d6d47e63a26",
+      "size": 931,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "법무/비밀유지계약서_표준양식.docx": {
+      "md5": "e7bab83888ce93e15ec03b32cde7a7e9",
+      "size": 37033,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "보안/IT자산_목록.csv": {
+      "md5": "b0d3818e5fdc5da24cd2e88af965f471",
+      "size": 1285,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 2
+    },
+    "보안/정보보안정책_v2.0.pdf": {
+      "md5": "add3abeefa2f710c9de1d4fef420d34a",
+      "size": 74379,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "영업/2024_영업실적.xlsx": {
+      "md5": "7449fb42c8291338e819f2a44f80933c",
+      "size": 5190,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "영업/2025_영업실적.xlsx": {
+      "md5": "3cb78c58d85778d6b63465fa2cef8250",
+      "size": 8450,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "영업/거래처_목록.csv": {
+      "md5": "07daeb8446b2eb89455d76072965d3d8",
+      "size": 1322,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 2
+    },
+    "영업/프로젝트_현황.json": {
+      "md5": "96841772e3e3cf802e089e032db5f9a6",
+      "size": 1970,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "운영/SEON_Monitor_운영매뉴얼.md": {
+      "md5": "f6a8fa71396c9c4f8ea1c661e15442a5",
+      "size": 1113,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-01.md": {
+      "md5": "7bbe7a918c53089f9fbf12f8122e193b",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-02.md": {
+      "md5": "2959ea75769ca06bf1abc9d8237a389e",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-03.md": {
+      "md5": "253d19bad61e5c47b96ef1f83c3f7d64",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-04.md": {
+      "md5": "51c29295dea176e4f1d162fdc44bd489",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-05.md": {
+      "md5": "a87434bca6b75adf5bfb4f011972eadf",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-06.md": {
+      "md5": "3701c265fa3979957a23aa21d11a827c",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-07.md": {
+      "md5": "a4262592a10f870ea33e6edb05f751ff",
+      "size": 467,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-08.md": {
+      "md5": "5300ea9648f4ec05e022d1918a68d3fd",
+      "size": 535,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-09.md": {
+      "md5": "c3331f080a81f5cdca183fcdc77dcb11",
+      "size": 466,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-10.md": {
+      "md5": "0e2f32f19497380faed59806fc4cadd1",
+      "size": 469,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-11.md": {
+      "md5": "e74d761ac4c5d77c17ca63e4a83e62c1",
+      "size": 531,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/월간운영리포트_2025-12.md": {
+      "md5": "1423a6bd03030b150dd6d0032a5e6006",
+      "size": 469,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "운영/장애보고서_INC-2025-0412.md": {
+      "md5": "d9313501526f336aaa10d462b3014aa3",
+      "size": 1219,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 6
+    },
+    "운영/장애보고서_INC-2025-0587.txt": {
+      "md5": "7842b1b07c9110f46eb23b0c62a70876",
+      "size": 1182,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "인사/신규입사자_온보딩가이드.docx": {
+      "md5": "bec174b69b62330618c95771bbfd726e",
+      "size": 37311,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "인사/여비규정_2025.pdf": {
+      "md5": "d12fb14a16573b7a85b42396c5d8cea9",
+      "size": 63683,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "인사/인사규정_v3.0.pdf": {
+      "md5": "bb8d8fd2dd947a5ec7a597de145803a4",
+      "size": 70180,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "인사/인사규정_v3.1.pdf": {
+      "md5": "4d1bffe90d4c24e1e0e369d00d397236",
+      "size": 70372,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "인사/인사규정_v3.2.pdf": {
+      "md5": "54011b7cc8b0a562b21c8acfad10d2cc",
+      "size": 71388,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "인사/조직도_2025-12.png": {
+      "md5": "528350b0c50d96501c9a7d75063a0746",
+      "size": 149647,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "재무/2025_재무제표.pdf": {
+      "md5": "cf66766a06bcec70770b9c0244669fc7",
+      "size": 70870,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "재무/2026_부서별_예산계획.xlsx": {
+      "md5": "02a70ee08e860630f46cb2d4a8d2f2d8",
+      "size": 6511,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 2
+    },
+    "재무/2026_부서별_예산계획_초안(2025-12-01).xlsx": {
+      "md5": "785c3f2b7e4d1e8662d76841c31f5a4d",
+      "size": 5725,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "재무/법인카드_사용내역_2025-10.xlsx": {
+      "md5": "a372c18fc701bffecc7d4f15ddf011ed",
+      "size": 5574,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "재무/법인카드_사용내역_2025-11.xlsx": {
+      "md5": "0a4a674e94456b40b8c134f22b18dab7",
+      "size": 5778,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "제품/SmartLine_X2_제품소개서.pptx": {
+      "md5": "f47f7b3e97f5dfac166e005bf1b6d6c4",
+      "size": 31913,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 5
+    },
+    "제품/고객지원_FAQ.md": {
+      "md5": "ba73d77f55c4d0d615a822ec9f2e729b",
+      "size": 789,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 4
+    },
+    "제품/품질검사성적서_L2511-07.pdf": {
+      "md5": "3c12d46502aa06e8ad1830de11d5a189",
+      "size": 60156,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 3
+    },
+    "총무/영수증_20251112_한우명가.png": {
+      "md5": "f7028fae6723619f27e3bb023e36d110",
+      "size": 66958,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "총무/영수증_20251118_KTX.png": {
+      "md5": "b79f45f8a99f6a9d6e8b6bc4078bd0c0",
+      "size": 66853,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    },
+    "총무/회의실_예약규정.txt": {
+      "md5": "85efba595cffbb466d3d77d1cbbb09a9",
+      "size": 640,
+      "mtime_ns": 1796726608000000000,
+      "status": "ok",
+      "n_chunks": 1
+    }
+  },
+  "corpus_version": "50c337023a1f",
+  "updated_at": "2026-12-10 03:35:34"
+}
