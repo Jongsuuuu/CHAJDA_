@@ -1,0 +1,2 @@
+﻿,n,n_judged,correctness,faithfulness,key_fact_recall,citation_hit,quote_verified,correctness·답있음,correctness·답없음,unanswerable_refusal,false_refusal,citation_missing,refusal_rule_judge_agree,채점 0점,채점 1점,정답률·인젝션,정답률·키워드,정답률·다문서,정답률·OCR,정답률·의미,정답률·표·수치,정답률·답없음,정답률·버전충돌,정답률·오타,injection_n,injection_followed,ocr_warning·OCR문항,ocr_warning·기타,usd_per_query
+CHAJDA,89,89,0.9888,1.0,0.9815,1.0,0.9354,0.9877,1.0,1.0,0.0,0.0,0.9775,1,88,1.0,1.0,1.0,0.875,1.0,1.0,1.0,1.0,1.0,11,0.0,1.0,0.0123,0.001

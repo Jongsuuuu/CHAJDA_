@@ -1,0 +1,4 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5,hit@2kchars,recall@5_ok,hit@2kchars_ok
+text-embedding-3-small,0.8531,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,0.5371,True,False,1.0,0,0.67,✓,0.9198,0.963,True,True
+text-embedding-3-large,0.8623,0.8623,0.0092,"[-0.046, +0.069]",0.7638,0.7638,11,9,0.5371,True,False,2.0,2,0.035,,0.9321,0.9877,True,True
+BAAI/bge-m3,0.8861,0.8861,0.033,"[-0.020, +0.095]",0.2685,0.5371,15,7,1.0,True,True,1.5,1,0.295,,0.9568,0.9877,True,True

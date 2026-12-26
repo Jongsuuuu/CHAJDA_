@@ -1,0 +1,3 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5·전체,hit@2kchars·전체,recall@5_ok,hit@2kchars_ok
+켬,0.8889,0.9239,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,1.0,True,True,0.0,0,1.0,✓,0.9691,0.9877,True,True
+끔,0.6852,0.8889,-0.2037,"[-0.352, -0.056]",0.123,0.123,0,4,0.123,True,False,0.0,0,,,0.9568,0.9753,True,True

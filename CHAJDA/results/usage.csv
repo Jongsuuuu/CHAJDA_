@@ -1,0 +1,2 @@
+﻿model,calls,prompt_tokens,completion_tokens,cost_usd
+gpt-4.1-mini,70,121366,16878,0.0756

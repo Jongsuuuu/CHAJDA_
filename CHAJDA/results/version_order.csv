@@ -1,0 +1,10 @@
+﻿id,비교 질문,버전 인식 · 끔,버전 인식 · 켬
+V01,아니오,True,True
+V02,아니오,False,True
+V03,아니오,False,True
+V04,직전 버전,False,True
+V05,아니오,False,True
+V06,직전 버전,True,True
+V07,직전 버전,True,True
+V08,모든 버전,True,True
+V09,버전 지정,True,True

@@ -1,0 +1,4 @@
+﻿candidate,mean,all_mean,delta,ci_vs_current,p,p_holm,win,loss,p_vs_best_holm,equivalent,noninferior,cost,cost_tier,selected_freq,선택,recall@5·전체,hit@2kchars·전체,recall@5_ok,hit@2kchars_ok
+dedup,0.9226,0.8531,0.0,"[+0.000, +0.000]",1.0,1.0,0,0,1.0,True,True,0.0,0,0.985,✓,0.9198,0.963,True,True
+duplicate,0.9196,0.8511,-0.003,"[-0.089, +0.083]",1.0,1.0,2,2,1.0,True,False,0.0,0,0.005,,0.9198,0.963,True,True
+off,0.9226,0.8564,0.0,"[-0.083, +0.083]",1.0,1.0,2,2,1.0,True,False,0.0,0,0.01,,0.9198,0.963,True,True
