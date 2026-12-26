@@ -1,0 +1,85 @@
+{
+  "updated_at": "2025-12-20",
+  "owner": "사업본부 PMO",
+  "projects": [
+    {
+      "id": "PRJ-2025-07",
+      "name": "현대모빌리티부품 울산공장 예지보전 PoC",
+      "customer_code": "C-1001",
+      "pm": "서다은",
+      "budget_krw": 420000000,
+      "status": "진행중",
+      "progress": 0.7,
+      "milestones": [
+        {
+          "name": "센서 설치",
+          "due": "2025-10-31",
+          "done": true
+        },
+        {
+          "name": "모델 검증 리포트",
+          "due": "2026-01-23",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "PRJ-2025-09",
+      "name": "한국이차전지소재 천안공장 SEON Monitor 확산",
+      "customer_code": "C-1002",
+      "pm": "강민석",
+      "budget_krw": 310000000,
+      "status": "완료",
+      "progress": 1.0,
+      "milestones": [
+        {
+          "name": "라인 12개 연동",
+          "due": "2025-11-14",
+          "done": true
+        }
+      ]
+    },
+    {
+      "id": "PRJ-2025-11",
+      "name": "하이퐁 산업단지 1차 공급",
+      "customer_code": "C-1006",
+      "pm": "최유나",
+      "budget_krw": 560000000,
+      "status": "진행중",
+      "progress": 0.35,
+      "milestones": [
+        {
+          "name": "현지 엔지니어 교육",
+          "due": "2025-12-12",
+          "done": true
+        },
+        {
+          "name": "게이트웨이 400대 설치",
+          "due": "2026-03-31",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "PRJ-2026-01",
+      "name": "SmartLine X3 개발",
+      "customer_code": null,
+      "pm": "임재원",
+      "budget_krw": 1250000000,
+      "status": "진행중",
+      "progress": 0.2,
+      "milestones": [
+        {
+          "name": "EVT 완료",
+          "due": "2026-02-27",
+          "done": false
+        },
+        {
+          "name": "양산 출시",
+          "due": "2026-06-30",
+          "done": false
+        }
+      ]
+    }
+  ]
+}
